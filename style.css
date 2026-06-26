@@ -1,0 +1,75 @@
+/* 1. Global Reset & Body Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212; /* Dark background */
+    color: #e0e0e0; /* Light grey text */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* 2. Flexbox Navigation */
+nav {
+    display: flex; /* This aligns items in a row */
+    justify-content: space-between; /* Pushes the name left and links right */
+    align-items: center; /* Centers them vertically */
+    background-color: #1e1e1e;
+    padding: 10px 50px;
+    border-bottom: 1px solid #333;
+}
+
+nav ul {
+    list-style: none; /* Removes the bullet points */
+    display: flex;
+    gap: 30px; /* Spacing between links */
+}
+
+nav a {
+    color: #64ffda; /* A cool teal accent color */
+    text-decoration: none; /* Removes the underline */
+    font-weight: bold;
+    transition: color 0.3s ease; /* Smooth hover effect */
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+/* 3. Section Formatting */
+header, section {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto; /* Centers the content block on the screen */
+}
+
+hr {
+    border-color: #333;
+    max-width: 800px;
+}
+
+/* 4. Project Cards */
+.project-card {
+    background-color: #1e1e1e;
+    padding: 20px 30px;
+    margin-bottom: 20px;
+    border-radius: 8px; /* Rounded corners */
+    border-left: 5px solid #64ffda; /* A nice colored accent line on the left */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Subtle shadow */
+}
+
+/* 5. Button Styling */
+button {
+    background-color: #64ffda;
+    color: #121212;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #52e0c4; /* Slightly darker teal when hovered */
+}
